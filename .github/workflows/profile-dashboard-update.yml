@@ -1,0 +1,36 @@
+name: Omarchy dashboard updater
+on:
+  schedule:
+    # Runs once daily at 00:15 UTC
+    - cron: '15 0 * * *'
+  push:
+    paths:
+      - 'data/*.json'
+      - 'scripts/build-readme-assets.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    name: Rebuild Omarchy profile SVG cards
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Sync telemetry and render SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build-readme-assets.mjs --sync
+      - name: Commit updated dashboard assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update omarchy profile dashboard"
+            git push
+          fi

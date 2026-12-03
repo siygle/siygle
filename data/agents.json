@@ -1,0 +1,56 @@
+{
+  "window": "90d",
+  "subtitle": "commits by coding agent · co-authors & drivers",
+  "note": "Set autoSync: true on any driver to overwrite its count from GitHub commit trailers during the daily workflow.",
+  "drivers": [
+    {
+      "id": "claude",
+      "name": "claude-code",
+      "label": "Anthropic",
+      "colorRole": "magenta",
+      "count": 168,
+      "matchers": ["claude", "noreply@anthropic.com"]
+    },
+    {
+      "id": "codex",
+      "name": "codex",
+      "label": "OpenAI",
+      "colorRole": "green",
+      "count": 114,
+      "matchers": ["codex", "agent=codex", "openai"]
+    },
+    {
+      "id": "antigravity",
+      "name": "antigravity",
+      "label": "Gemini",
+      "colorRole": "blue",
+      "count": 72,
+      "matchers": ["antigravity", "gemini", "noreply@google.com"]
+    },
+    {
+      "id": "opencode",
+      "name": "opencode",
+      "label": "TUI",
+      "colorRole": "cyan",
+      "count": 31,
+      "matchers": ["opencode"]
+    },
+    {
+      "id": "pi",
+      "name": "pi / grok",
+      "label": "Sidekick",
+      "colorRole": "yellow",
+      "count": 18,
+      "matchers": ["pi-agent", "grok", "xai", "cursor", "copilot"]
+    },
+    {
+      "id": "manual",
+      "name": "manual",
+      "label": "human",
+      "colorRole": "red",
+      "count": 14,
+      "isManual": true,
+      "funTag": "artisanal · hand-typed"
+    }
+  ]
+}

@@ -1,26 +1,33 @@
-## Github status
+<p align="center">
+  <img alt="siygle — Omarchy profile dashboard" src="./assets/omarchy-dashboard.svg" width="100%">
+</p>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siygle&theme=default)
+<p align="center">
+  <a href="https://sylee.dev"><code>sylee.dev</code></a> ·
+  <a href="https://sylee.dev/projects"><code>projects</code></a> ·
+  <a href="https://sylee.dev/blog"><code>blog</code></a> ·
+  <a href="https://sylee.dev/newsletter"><code>murmur</code></a>
+</p>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=siygle&theme=default)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siygle&theme=default&utcOffset=8)
+<details>
+<summary><code>❯ ~/writing — latest murmur &amp; blog</code></summary>
 
-## Latest MurMur
+<br>
+
+**MurMur** · [sylee.dev/newsletter](https://sylee.dev/newsletter)
 
 <!-- CHAT-POST-LIST:START -->
 - [網路黑手的呢喃 - #73](https://sylee.dev/newsletter/網路黑手的呢喃-73)
 - [網路黑手的呢喃 - #72](https://sylee.dev/newsletter/whispers-of-network-tinkerer-72)
 - [無人車的未來？ - #71](https://sylee.dev/newsletter/whispers-of-network-tinkerer-71)
-- [最近湧出不少 AI 相關的想法 - #70](https://sylee.dev/newsletter/whispers-of-network-tinkerer-70)
-- [重回、呢喃 - #69](https://sylee.dev/newsletter/whispers-of-network-tinkerer-69)
 <!-- CHAT-POST-LIST:END -->
 
-## Latest Blog
+**Blog** · [sylee.dev/blog](https://sylee.dev/blog)
 
 <!-- BLOG-POST-LIST:START -->
 - [以後的軟體都得 AI Native 了](https://sylee.dev/blog/all-software-might-need-agent-support)
 - [自從有了 AI，世界變得太快了](https://sylee.dev/blog/2026-01-21-ai-move-so-fast)
 - [老是作重造輪的事 - 又改了 chat 分站](https://sylee.dev/blog/2024-05-08-rewrite-chat)
-- [實作 bluesky custom feed](https://sylee.dev/blog/2023-06-13-bluesky-custom-feed)
-- [val.town 實戰，快速實作一個 Bluesky 轉貼機器人](https://sylee.dev/blog/2023-05-28-val-town-bluesky-repost-scheduler)
 <!-- BLOG-POST-LIST:END -->
+
+</details>
