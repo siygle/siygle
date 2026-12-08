@@ -187,6 +187,6 @@
   <g id="statusline">
     <rect x="10" y="418" width="860" height="28" fill="#eff1f5" stroke="#acb0be" stroke-width="2"/>
     <text x="22" y="436" font-size="10.5" fill="#5c5f77"><tspan fill="#40a02b">●</tspan> <tspan fill="#40a02b" font-weight="600">online</tspan>  <tspan fill="#ccd0da">│</tspan>  palette: catppuccin-latte  <tspan fill="#ccd0da">│</tspan>  omarchy · hyprland</text>
-    <text x="858" y="436" font-size="10.5" fill="#7c7f93" text-anchor="end">synced 2026-12-07  <tspan fill="#ccd0da">│</tspan>  github.com/siygle</text>
+    <text x="858" y="436" font-size="10.5" fill="#7c7f93" text-anchor="end">synced 2026-12-08  <tspan fill="#ccd0da">│</tspan>  github.com/siygle</text>
   </g>
 </svg>
