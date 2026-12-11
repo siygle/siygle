@@ -141,28 +141,28 @@
     <text x="566" y="261" font-size="9" fill="#7c7f93" text-anchor="end">0</text>
     <rect x="573.7" y="167" width="8" height="91" fill="#1e66f5"/>
     <rect x="585.1" y="209" width="8" height="49" fill="#179299"/>
-    <rect x="596.5" y="249" width="8" height="9" fill="#9ca0b0"/>
+    <rect x="596.5" y="246" width="8" height="12" fill="#9ca0b0"/>
     <rect x="608.0" y="256" width="8" height="2" fill="#9ca0b0"/>
     <rect x="619.4" y="257" width="8" height="1" fill="#ccd0da"/>
     <rect x="630.8" y="257" width="8" height="1" fill="#ccd0da"/>
     <rect x="642.2" y="257" width="8" height="1" fill="#ccd0da"/>
-    <rect x="653.6" y="249" width="8" height="9" fill="#9ca0b0"/>
+    <rect x="653.6" y="246" width="8" height="12" fill="#9ca0b0"/>
     <rect x="665.0" y="242" width="8" height="16" fill="#9ca0b0"/>
     <rect x="676.5" y="252" width="8" height="6" fill="#9ca0b0"/>
-    <rect x="687.9" y="235" width="8" height="23" fill="#9ca0b0"/>
+    <rect x="687.9" y="233" width="8" height="25" fill="#9ca0b0"/>
     <rect x="699.3" y="204" width="8" height="54" fill="#9ca0b0"/>
-    <rect x="710.7" y="242" width="8" height="16" fill="#9ca0b0"/>
+    <rect x="710.7" y="245" width="8" height="13" fill="#9ca0b0"/>
     <rect x="722.1" y="238" width="8" height="20" fill="#9ca0b0"/>
     <rect x="733.5" y="237" width="8" height="21" fill="#9ca0b0"/>
     <rect x="745.0" y="230" width="8" height="28" fill="#9ca0b0"/>
     <rect x="756.4" y="232" width="8" height="26" fill="#9ca0b0"/>
     <rect x="767.8" y="251" width="8" height="7" fill="#9ca0b0"/>
     <rect x="779.2" y="245" width="8" height="13" fill="#9ca0b0"/>
-    <rect x="790.6" y="241" width="8" height="17" fill="#9ca0b0"/>
+    <rect x="790.6" y="242" width="8" height="16" fill="#9ca0b0"/>
     <rect x="802.0" y="242" width="8" height="16" fill="#9ca0b0"/>
-    <rect x="813.5" y="240" width="8" height="18" fill="#9ca0b0"/>
+    <rect x="813.5" y="242" width="8" height="16" fill="#9ca0b0"/>
     <rect x="824.9" y="240" width="8" height="18" fill="#179299"/>
-    <rect x="836.3" y="226" width="8" height="32" fill="#179299"/>
+    <rect x="836.3" y="229" width="8" height="29" fill="#179299"/>
     <text x="577.7" y="272" font-size="9" fill="#7c7f93" text-anchor="middle">00</text>
     <text x="646.2" y="272" font-size="9" fill="#7c7f93" text-anchor="middle">06</text>
     <text x="714.7" y="272" font-size="9" fill="#7c7f93" text-anchor="middle">12</text>
@@ -174,7 +174,7 @@
     <text x="550" y="349" font-size="9" fill="#5c5f77">74 commits</text>
     <rect x="648" y="296" width="98" height="62" fill="#e3e4e8" stroke="#ccd0da" stroke-width="1"/>
     <text x="658" y="313" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7c7f93">NIGHT OWL</text>
-    <text x="658" y="335" font-size="16" font-weight="700" fill="#179299">39%</text>
+    <text x="658" y="335" font-size="16" font-weight="700" fill="#179299">38%</text>
     <text x="658" y="349" font-size="9" fill="#5c5f77">22:00-01:59</text>
     <rect x="756" y="296" width="98" height="62" fill="#e3e4e8" stroke="#ccd0da" stroke-width="1"/>
     <text x="766" y="313" font-size="9" font-weight="600" letter-spacing="0.4" fill="#7c7f93">SAMPLE</text>
@@ -187,6 +187,6 @@
   <g id="statusline">
     <rect x="10" y="418" width="860" height="28" fill="#eff1f5" stroke="#acb0be" stroke-width="2"/>
     <text x="22" y="436" font-size="10.5" fill="#5c5f77"><tspan fill="#40a02b">●</tspan> <tspan fill="#40a02b" font-weight="600">online</tspan>  <tspan fill="#ccd0da">│</tspan>  palette: catppuccin-latte  <tspan fill="#ccd0da">│</tspan>  omarchy · hyprland</text>
-    <text x="858" y="436" font-size="10.5" fill="#7c7f93" text-anchor="end">synced 2026-12-10  <tspan fill="#ccd0da">│</tspan>  github.com/siygle</text>
+    <text x="858" y="436" font-size="10.5" fill="#7c7f93" text-anchor="end">synced 2026-12-11  <tspan fill="#ccd0da">│</tspan>  github.com/siygle</text>
   </g>
 </svg>
