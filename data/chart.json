@@ -35,8 +35,8 @@
   ],
   "highlightLabel": "night owl (22-01h)",
   "values": [
-    75,
-    42,
+    74,
+    39,
     8,
     1,
     0,
@@ -51,20 +51,20 @@
     13,
     16,
     22,
-    23,
+    22,
     9,
     12,
+    12,
+    17,
     13,
-    13,
-    13,
-    19,
+    21,
     25
   ],
   "metrics": [
     {
       "label": "PEAK HOUR",
       "value": "00:00",
-      "sub": "75 commits",
+      "sub": "74 commits",
       "colorRole": "accent"
     },
     {
